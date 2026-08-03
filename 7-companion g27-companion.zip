@@ -1,0 +1,33 @@
+{
+  "name": "g27-companion",
+  "version": "1.0.0",
+  "description": "Companion moderno para o Logitech G27 - telemetria ao vivo, curva de resposta e perfis por jogo",
+  "main": "main.js",
+  "author": "pedromarretada",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^31.3.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.pedromarretada.g27companion",
+    "productName": "G27 Companion",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
